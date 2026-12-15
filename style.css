@@ -1822,6 +1822,19 @@ video {
   .Facilities {
     max-width: min(1200px, calc(100vw - 120px));
     min-width: 0;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .Button2 {
+    left: calc(50% - 570px);
+  }
+
+  .video-container {
+    width: min(1200px, calc(100vw - 10px));
+    left: 50%;
+    margin-left: 0;
+    transform: translateX(-50%);
   }
 
   footer {
