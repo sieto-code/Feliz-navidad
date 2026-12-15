@@ -1847,6 +1847,25 @@ video {
     max-width: min(900px, calc(100vw - 160px));
   }
 
+  .karousel-container {
+    width: min(1000px, calc(90vw - 40px));
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .karousel-container .paraead {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+  }
+
+  .karousel-container .paraead a {
+    margin-left: 0;
+    padding-left: 0;
+    white-space: nowrap;
+  }
+
   .carousel-container,
   .karousel-container {
     max-width: min(1000px, calc(90vw - 40px));
