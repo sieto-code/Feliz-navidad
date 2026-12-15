@@ -1845,6 +1845,55 @@ video {
 
   .member-container {
     max-width: min(900px, calc(100vw - 160px));
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .meeting {
+    width: min(1350px, calc(100vw - 16px));
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  #contenter {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .box-over {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .box-over h1,
+  .box-over p {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .carousel-container {
+    width: min(1000px, calc(90vw - 40px));
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .carousel-container .parahead {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+  }
+
+  .carousel-container .parahead a {
+    margin-left: 0;
+    padding-left: 0;
+    white-space: nowrap;
+  }
+
+  .carosel {
+    width: min(1400px, calc(100vw - 16px));
+    left: 50%;
+    transform: translateX(-50%);
   }
 
   .karousel-container {
