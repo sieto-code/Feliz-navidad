@@ -1825,10 +1825,12 @@ video {
   }
 
   footer {
-    width: min(1400px, calc(100vw - 16px));
-    left: 50%;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    left: 0;
     right: auto;
-    transform: translateX(-50%);
+    transform: none;
   }
 
   .video-container {
@@ -1836,8 +1838,7 @@ video {
   }
 
   .meeting,
-  .carosel,
-  footer {
+  .carosel {
     max-width: min(1400px, calc(100vw - 16px));
     box-sizing: border-box;
   }
