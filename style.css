@@ -1826,12 +1826,30 @@ video {
     transform: translateX(-50%);
   }
 
+  .award,
+  .heading,
+  .note,
+  .fachead {
+    text-align: center;
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .master-container {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .Button {
+    left: calc(50% + 297.5px);
+  }
+
   .Button2 {
-    left: calc(50% - 570px);
+    left: calc(50% - 328px);
   }
 
   .video-container {
-    width: min(1200px, calc(100vw - 10px));
+    width: min(1200px, calc(100vw - 16px));
     left: 50%;
     margin-left: 0;
     transform: translateX(-50%);
