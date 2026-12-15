@@ -1822,30 +1822,30 @@ video {
   .Facilities {
     max-width: min(1200px, calc(100vw - 120px));
     min-width: 0;
-    left: 50%;
-    transform: translateX(-50%);
+    left: 120px;
+    transform: none;
   }
 
   .award,
   .heading,
   .note,
   .fachead {
-    text-align: center;
+    text-align: left;
+    margin-left: 10px;
+    margin-right: 10px;
+  }
+
+  .master-container {
     margin-left: 0;
     margin-right: 0;
   }
 
-  .master-container {
-    margin-left: auto;
-    margin-right: auto;
-  }
-
   .Button {
-    left: calc(50% + 297.5px);
+    left: 585px;
   }
 
   .Button2 {
-    left: calc(50% - 328px);
+    left: 80px;
   }
 
   .video-container {
