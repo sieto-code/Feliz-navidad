@@ -1846,3 +1846,18 @@ video {
   }
 }
 
+@media (max-width: 1199px) {
+  footer {
+    left: 0;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  footer .kontainer {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+  }
+}
+
