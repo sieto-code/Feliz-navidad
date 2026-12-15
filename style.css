@@ -1922,9 +1922,10 @@ video {
   }
 
   .carosel {
-    width: min(1400px, calc(100vw - 16px));
-    left: 50%;
-    transform: translateX(-50%);
+    width: 100%;
+    max-width: 100%;
+    left: 0;
+    transform: none;
   }
 
   .karousel-container {
